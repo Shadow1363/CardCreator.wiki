@@ -14,4 +14,4 @@
 - A card is not activated again until it’s [Reactivated](#Reactivate).
 ### Reactivate
 - **Physical Action:** Rotate a card that has already been rotate 90 degrees clockwise, 90 degrees anti clockwise.
-- Allows the card to be [Active](Wiki.md#Activate) again.
+- Allows the card to be [Active](#Activate) again.

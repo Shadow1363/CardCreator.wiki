@@ -6,8 +6,6 @@
 - Trigger an ability when card is [healed]() or [overhealed]().
 ### On Damage
 - Trigger an ability when card is damaged by an attack.
-### Once per turn
-- Specifies that trigger can only happen once every turn.
 ### On Reveal
 - Trigger an ability when a card is played.
 ### Activate
